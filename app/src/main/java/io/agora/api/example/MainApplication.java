@@ -24,8 +24,8 @@ public class MainApplication extends Application {
         super.onCreate();
         initExamples();
         //todo --- facebeauty start
-         #请联系商务获取美颜授权码key
-        FBEffect.shareInstance().initFaceBeauty(getApplicationContext(), "YOUR_APP_ID", new InitCallback() {
+        // 请联系商务获取美颜授权码 key，也可在根目录 gradle.properties 的 FACE_BEAUTY_APP_ID 中修改
+        FBEffect.shareInstance().initFaceBeauty(getApplicationContext(), BuildConfig.FACE_BEAUTY_APP_ID, new InitCallback() {
             @Override public void onInitSuccess() {
 
             }

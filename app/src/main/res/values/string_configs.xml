@@ -16,7 +16,7 @@
 
     进入声网控制台(https://console.agora.io/)，创建一个项目，进入项目配置页，即可看到APP ID。
     -->
-    <string name="agora_app_id" translatable="false">f687fe79*****a3bf563a</string>
+    <string name="agora_app_id" translatable="false"></string>
 
 
     <!--
@@ -36,6 +36,6 @@
 
     注意：App证书放在客户端不安全，推荐放在服务端以确保 App 证书不会泄露。
     -->
-    <string name="agora_app_certificate" translatable="false">YOUR APP CERTIFICATE</string>
+    <string name="agora_app_certificate" translatable="false"></string>
 
 </resources>

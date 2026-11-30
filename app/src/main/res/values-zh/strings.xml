@@ -235,6 +235,7 @@
     <string name="beats_per_measure">Beats per Measure</string>
     <string name="beats_per_minute">Beats per Minute</string>
     <string name="face_beautify">美颜</string>
+    <string name="face_beauty" translatable="false">FaceBeauty</string>
     <string name="lightening">美白</string>
     <string name="redness">红润</string>
     <string name="sharpness">锐利</string>

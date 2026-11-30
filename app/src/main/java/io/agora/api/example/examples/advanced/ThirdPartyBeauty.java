@@ -52,6 +52,9 @@ public class ThirdPartyBeauty extends BaseFragment {
         List<Integer> beautyActionIds = new ArrayList<>();
         List<String> beautyLabels = new ArrayList<>();
 
+        beautyLabels.add(getString(R.string.face_beauty));
+        beautyActionIds.add(R.id.action_third_party_beauty_to_facebeauty);
+
         etChannel = view.findViewById(R.id.et_channel);
         snBeautyType = view.findViewById(R.id.sn_beauty_type);
 

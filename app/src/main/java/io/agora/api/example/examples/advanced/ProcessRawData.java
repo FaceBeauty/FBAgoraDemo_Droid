@@ -178,6 +178,13 @@ public class ProcessRawData extends BaseFragment implements View.OnClickListener
         join = view.findViewById(R.id.btn_join);
         snapshotBtn = view.findViewById(R.id.btn_snapshot);
         et_channel = view.findViewById(R.id.et_channel);
+        Bundle args = getArguments();
+        if (args != null) {
+            String channelName = args.getString(getString(R.string.key_channel_name));
+            if (channelName != null && !channelName.isEmpty()) {
+                et_channel.setText(channelName);
+            }
+        }
         join.setOnClickListener(this);
         snapshotBtn.setOnClickListener(this);
         fl_local = view.findViewById(R.id.fl_local);

@@ -288,7 +288,7 @@
     <string name="token_expired">The token is expired.</string>
     <string name="scenetime_beauty">SceneTimeBeauty</string>
     <string name="scenetime_integrate_tip">SenseTime library is not integrated! Please read README before compiling</string>
-    <string name="face_beauty" translatable="false">Face Beauty</string>
+    <string name="face_beauty" translatable="false">FaceBeauty</string>
     <string name="makeup" translatable="false">Makeup</string>
     <string name="sticker" translatable="false">Sticker</string>
     <string name="filter" translatable="false">Filter</string>
