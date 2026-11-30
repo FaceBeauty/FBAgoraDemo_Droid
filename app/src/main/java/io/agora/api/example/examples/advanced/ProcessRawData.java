@@ -268,9 +268,6 @@ public class ProcessRawData extends BaseFragment implements View.OnClickListener
         fl_local.addView(FBPanelLayout,
             new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         FBPanelLayout.showPanel(FBViewState.BEAUTY);//美颜-美型-滤镜
-//        FBPanelLayout.showPanel(FBViewState.LIGHT_MAKEUP);//轻彩妆
-//        FBPanelLayout.showPanel(FBViewState.MASK);//面具
-//        FBPanelLayout.showPanel(FBViewState.STICKER);//贴纸
         //todo --- facebeauty end
 
         // Setup local video to render your local camera preview
